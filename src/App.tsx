@@ -9,6 +9,7 @@
  */
 
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 
 const INSPECTION_ITEMS = [
   // 運転者席
@@ -1251,6 +1252,8 @@ export default function App() {
   ]);
 
   return (
+    <>
+      <Analytics />
     <div className="min-h-screen bg-gray-100 flex items-center justify-center p-4">
       <div
         className={`bg-white shadow-2xl overflow-hidden border border-gray-200 flex flex-col transition-all duration-300 ${
@@ -2261,5 +2264,6 @@ export default function App() {
         )}
       </div>
     </div>
+    </>
   );
 }
